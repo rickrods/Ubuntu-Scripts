@@ -1,0 +1,2 @@
+// Setting it to 0 forces APT to send one request and wait for the complete response before sending the next. Fixes hash errors
+Acquire::http::Pipeline-Depth "0";
