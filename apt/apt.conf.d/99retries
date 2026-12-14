@@ -1,0 +1,2 @@
+// Automatically retry failed package or metadata downloads up to 8 times before giving up.
+Acquire::Retries "8";
