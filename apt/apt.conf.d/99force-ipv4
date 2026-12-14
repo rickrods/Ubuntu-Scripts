@@ -1,0 +1,2 @@
+// Disable IPv6 
+Acquire::ForceIPv4 "true";
